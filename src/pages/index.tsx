@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
       <Head>
-        <title>Psicóloga Dra. Isabela Castelli</title>
+        <title>Psicóloga Dra. Isabel Meireles</title>
       </Head>
 
       <Navbar />
